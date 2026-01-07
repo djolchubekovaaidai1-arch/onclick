@@ -1,0 +1,81 @@
+
+
+ .colors {
+    display: flex;
+    gap: 10px; 
+ } 
+
+.color {
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: 1px solid red;
+    padding: 3px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.pink-titan{
+    background-color: #F7BFC7 ;
+}
+.white-titan{
+    background-color: white;
+}
+.black-titan{
+    background-color: black;
+}
+.blue-titan{
+    background-color: #E1F1FC ;
+}
+.green-titan{
+    background-color: #C1CCB3 ;
+}
+
+    body {
+    background: #0f1115;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.card {
+    background: #161a22;
+    padding: 20px;
+    border-radius: 20px;
+    width: 340px;
+    text-align: center;
+}
+
+.poster {
+    width: 100%;
+    border-radius: 16px;
+    margin-bottom: 15px;
+}
+
+/* блок мини-кнопок */
+.thumbs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.thumb {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    cursor: pointer;
+    object-fit: cover;
+    border: 2px solid #ffffff30;
+    transition: .2s;
+}
+
+.thumb:hover {
+    border-color: #4da6ff;
+}
+
+.thumb.active {
+    border-color: #4da6ff;
+}
+
